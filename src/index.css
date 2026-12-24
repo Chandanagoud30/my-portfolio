@@ -1,0 +1,58 @@
+
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0f0000;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Visible animated background */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -30%;
+  z-index: 0;
+  pointer-events: none;
+
+  background:
+    radial-gradient(ellipse at 20% 30%, rgba(210, 11, 11, 0.38), transparent 35%),
+    radial-gradient(ellipse at 80% 25%, rgba(28, 135, 161, 0.32), transparent 35%),
+    radial-gradient(ellipse at 60% 80%, rgba(15, 77, 128, 0.28), transparent 35%);
+
+  filter: blur(65px);
+  animation: movingGlow 9s ease-in-out infinite alternate;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+}
+
+@keyframes movingGlow {
+  0% {
+    transform: translate(-8%, -5%) scale(0.9) rotate(0deg);
+  }
+
+  50% {
+    transform: translate(5%, 7%) scale(1.1) rotate(8deg);
+  }
+
+  100% {
+    transform: translate(9%, -4%) scale(1) rotate(-8deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none;
+  }
+}
