@@ -1,32 +1,44 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Chandana Gurram | Personal Portfolio
 
-Currently, two official plugins are available:
+Welcome to my personal portfolio! This website showcases my software engineering skills, technical projects, and experience in Python development, backend engineering, full-stack development, and AI/ML.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About Me
 
-## React Compiler
+I'm Chandana Gurram, a software engineer interested in building scalable backend applications, data-driven solutions, and practical AI/ML applications.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies
 
-## Expanding the Oxlint configuration
+- Python, Java, JavaScript, TypeScript
+- React, Angular
+- FastAPI, Django, Spring Boot
+- PostgreSQL, MySQL, Redis
+- AWS, Docker, Kubernetes
+- Pandas, Scikit-learn, XGBoost, LangGraph
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Featured Projects
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+### 1. Automated Data Pipeline & Analytics
+Python ETL pipeline with data cleaning, validation, PostgreSQL storage, FastAPI, and Streamlit.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+[View Project](https://github.com/Chandanagoud30/automated-data-pipeline-analytics)
+
+### 2. Intelligent Fraud Detection System
+Machine learning fraud classification application using XGBoost, FastAPI, and Streamlit.
+
+[View Project](https://github.com/Chandanagoud30/intelligent-fraud-detection-system)
+
+### 3. Business Intelligence & AI Workflow
+Revenue forecasting, churn analysis, and LangGraph-based business analysis workflow.
+
+[View Project](https://github.com/Chandanagoud30/autonomous-business-intelligence-ai)
+
+## Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/chandana-gurram-533997425/)
+- [GitHub](https://github.com/Chandanagoud30)
+- Email: chandanag9515@gmail.com
+
+## Built With
+
+React · TypeScript · Vite · CSS
